@@ -1,0 +1,467 @@
+{
+  "pdfs_processed": 6,
+  "raw_lines_extracted": 172,
+  "lines_flagged_for_review": 0,
+  "spread_cells_matching_ground_truth": "522/522",
+  "spread_cell_accuracy": 1.0,
+  "planted_error_caught": true,
+  "planted_error_findings": [
+    "Assets 35,013,000 != liabilities + equity 34,763,000",
+    "Total assets 35,013,000 != reported total liabilities & equity 34,763,000",
+    "Total assets: reported 35,013,000, components sum to 34,763,000"
+  ],
+  "mapping_heldout_v1": {
+    "rules": {
+      "n": 100,
+      "correct": 98,
+      "accuracy": 0.98,
+      "errors_flagged_for_review": 0,
+      "errors": [
+        [
+          "Trade debtors",
+          "BS.AR",
+          "BS.STD",
+          "rule"
+        ],
+        [
+          "Accrued expenses payable",
+          "BS.ACCR",
+          "BS.AP",
+          "rule"
+        ]
+      ]
+    },
+    "fuzzy": {
+      "n": 100,
+      "correct": 65,
+      "accuracy": 0.65,
+      "errors_flagged_for_review": 14,
+      "errors": [
+        [
+          "Revenue from contracts with customers",
+          "IS.REV",
+          "IS.TAX",
+          "fuzzy"
+        ],
+        [
+          "Gross sales less returns",
+          "IS.REV",
+          "IS.GP",
+          "fuzzy"
+        ],
+        [
+          "Income from sales",
+          "IS.REV",
+          "IS.EBT",
+          "fuzzy"
+        ],
+        [
+          "Admin and selling costs",
+          "IS.SGA",
+          "IS.INT",
+          "fuzzy"
+        ],
+        [
+          "Operating result",
+          "IS.EBIT",
+          "IS.REV",
+          "fuzzy"
+        ],
+        [
+          "Earnings before interest and taxes",
+          "IS.EBIT",
+          "IS.EBT",
+          "fuzzy"
+        ],
+        [
+          "Interest cost",
+          "IS.INT",
+          "IS.COGS",
+          "fuzzy"
+        ],
+        [
+          "Pretax profit",
+          "IS.EBT",
+          "IS.NI",
+          "fuzzy"
+        ],
+        [
+          "Tax charge",
+          "IS.TAX",
+          "IS.EBT",
+          "fuzzy"
+        ],
+        [
+          "Corporate tax",
+          "IS.TAX",
+          "IS.EBT",
+          "fuzzy"
+        ],
+        [
+          "Net income attributable to owners",
+          "IS.NI",
+          "IS.TAX",
+          "fuzzy"
+        ],
+        [
+          "Earnings for the year",
+          "IS.NI",
+          "IS.EBT",
+          "fuzzy"
+        ],
+        [
+          "Cash & short-term deposits",
+          "BS.CASH",
+          "BS.STD",
+          "fuzzy"
+        ],
+        [
+          "Raw materials and finished goods",
+          "BS.INV",
+          "BS.AP",
+          "fuzzy"
+        ],
+        [
+          "Goods held for resale",
+          "BS.INV",
+          "BS.OCA",
+          "fuzzy"
+        ],
+        [
+          "Other short-term assets",
+          "BS.OCA",
+          "BS.ONCA",
+          "fuzzy"
+        ],
+        [
+          "Total of current assets",
+          "BS.TCA",
+          "BS.OCA",
+          "fuzzy"
+        ],
+        [
+          "Aggregate current assets",
+          "BS.TCA",
+          "BS.OCA",
+          "fuzzy"
+        ],
+        [
+          "Land, buildings and machinery",
+          "BS.PPE",
+          "BS.TLE",
+          "fuzzy"
+        ],
+        [
+          "Sum of assets",
+          "BS.TA",
+          "BS.PPE",
+          "fuzzy"
+        ],
+        [
+          "Amounts owed to suppliers",
+          "BS.AP",
+          "BS.AR",
+          "fuzzy"
+        ],
+        [
+          "Loans due within one year",
+          "BS.STD",
+          "BS.INV",
+          "fuzzy"
+        ],
+        [
+          "Notes payable, current",
+          "BS.STD",
+          "BS.AP",
+          "fuzzy"
+        ],
+        [
+          "Other short-term liabilities",
+          "BS.ACCR",
+          "BS.ONCL",
+          "fuzzy"
+        ],
+        [
+          "Total of current liabilities",
+          "BS.TCL",
+          "BS.ACCR",
+          "fuzzy"
+        ],
+        [
+          "Aggregate current liabilities",
+          "BS.TCL",
+          "BS.ACCR",
+          "fuzzy"
+        ],
+        [
+          "Term loans, non-current",
+          "BS.LTD",
+          "BS.ONCA",
+          "fuzzy"
+        ],
+        [
+          "Loans payable after twelve months",
+          "BS.LTD",
+          "BS.AP",
+          "fuzzy"
+        ],
+        [
+          "Long-term provisions",
+          "BS.ONCL",
+          "BS.LTD",
+          "fuzzy"
+        ],
+        [
+          "Total debts and liabilities",
+          "BS.TL",
+          "BS.TLE",
+          "fuzzy"
+        ],
+        [
+          "Ordinary shares",
+          "BS.SC",
+          "BS.AP",
+          "fuzzy"
+        ],
+        [
+          "Owners' capital contributions",
+          "BS.SC",
+          "BS.TCL",
+          "fuzzy"
+        ],
+        [
+          "Profit and loss reserve",
+          "BS.RE",
+          "BS.PPE",
+          "fuzzy"
+        ],
+        [
+          "Equity attributable to owners",
+          "BS.TE",
+          "BS.TLE",
+          "fuzzy"
+        ],
+        [
+          "Total funding",
+          "BS.TLE",
+          "BS.TE",
+          "fuzzy"
+        ]
+      ]
+    }
+  },
+  "mapping_blind_v2": {
+    "rules": {
+      "n": 36,
+      "correct": 30,
+      "accuracy": 0.8333,
+      "errors_flagged_for_review": 2,
+      "errors": [
+        [
+          "Fee income",
+          "IS.REV",
+          "IS.NI",
+          "fuzzy"
+        ],
+        [
+          "Materials and labour consumed",
+          "IS.COGS",
+          "IS.SGA",
+          "fuzzy"
+        ],
+        [
+          "Staff and office costs",
+          "IS.SGA",
+          "IS.INT",
+          "fuzzy"
+        ],
+        [
+          "Operating earnings",
+          "IS.EBIT",
+          "IS.NI",
+          "fuzzy"
+        ],
+        [
+          "Due to suppliers",
+          "BS.AP",
+          "BS.AR",
+          "fuzzy"
+        ],
+        [
+          "Total short-term liabilities",
+          "BS.TCL",
+          "BS.TL",
+          "rule"
+        ]
+      ]
+    },
+    "fuzzy": {
+      "n": 36,
+      "correct": 26,
+      "accuracy": 0.7222,
+      "errors_flagged_for_review": 4,
+      "errors": [
+        [
+          "Fee income",
+          "IS.REV",
+          "IS.NI",
+          "fuzzy"
+        ],
+        [
+          "Materials and labour consumed",
+          "IS.COGS",
+          "IS.SGA",
+          "fuzzy"
+        ],
+        [
+          "Staff and office costs",
+          "IS.SGA",
+          "IS.INT",
+          "fuzzy"
+        ],
+        [
+          "Operating earnings",
+          "IS.EBIT",
+          "IS.NI",
+          "fuzzy"
+        ],
+        [
+          "Short-term bank deposits and cash",
+          "BS.CASH",
+          "BS.STD",
+          "fuzzy"
+        ],
+        [
+          "Finished goods and work in progress",
+          "BS.INV",
+          "BS.OCA",
+          "fuzzy"
+        ],
+        [
+          "Total current assets, net",
+          "BS.TCA",
+          "BS.OCA",
+          "fuzzy"
+        ],
+        [
+          "Software and other intangibles",
+          "BS.ONCA",
+          "BS.AP",
+          "fuzzy"
+        ],
+        [
+          "Due to suppliers",
+          "BS.AP",
+          "BS.AR",
+          "fuzzy"
+        ],
+        [
+          "Wages and taxes accrued",
+          "BS.ACCR",
+          "BS.AP",
+          "fuzzy"
+        ]
+      ]
+    }
+  },
+  "borrowers": [
+    {
+      "company": "Bluefinch Tooling Co. (fictional)",
+      "dscr": 2.78,
+      "debt_to_ebitda": 1.47,
+      "current_ratio": 1.83,
+      "breaches": [],
+      "watch": [],
+      "validation_errors": 0,
+      "trend_flags": []
+    },
+    {
+      "company": "Harrowgate Fresh Foods Ltd. (fictional)",
+      "dscr": 1.26,
+      "debt_to_ebitda": 3.3,
+      "current_ratio": 2.33,
+      "breaches": [],
+      "watch": [
+        "Minimum DSCR",
+        "Maximum debt / EBITDA",
+        "Minimum interest coverage"
+      ],
+      "validation_errors": 0,
+      "trend_flags": [
+        "Debt / equity (x) rose every year (0.59 -> 0.68)"
+      ]
+    },
+    {
+      "company": "Quillmere Software Inc. (fictional)",
+      "dscr": 4.63,
+      "debt_to_ebitda": 0.83,
+      "current_ratio": 2.81,
+      "breaches": [],
+      "watch": [],
+      "validation_errors": 0,
+      "trend_flags": []
+    },
+    {
+      "company": "Saltmarsh Logistics Group (fictional)",
+      "dscr": 1.01,
+      "debt_to_ebitda": 3.92,
+      "current_ratio": 1.59,
+      "breaches": [
+        "Minimum DSCR",
+        "Maximum debt / equity",
+        "Maximum debt / EBITDA",
+        "Minimum interest coverage"
+      ],
+      "watch": [],
+      "validation_errors": 0,
+      "trend_flags": [
+        "DSCR, EBITDA / (interest + current debt) (x) declined every year (1.58 -> 1.01)",
+        "Current ratio (x) declined every year (1.88 -> 1.59)",
+        "Interest coverage, EBIT / interest (x) declined every year (4.16 -> 2.47)",
+        "Gross margin declined every year (0.27 -> 0.23)",
+        "Net margin declined every year (0.07 -> 0.04)",
+        "Debt / equity (x) rose every year (1.52 -> 3.01)",
+        "Debt / EBITDA (x) rose every year (2.52 -> 3.92)"
+      ]
+    },
+    {
+      "company": "Copperleaf Home Goods LLC (fictional)",
+      "dscr": 1.01,
+      "debt_to_ebitda": 3.75,
+      "current_ratio": 1.73,
+      "breaches": [
+        "Minimum DSCR",
+        "Maximum debt / EBITDA",
+        "Minimum interest coverage"
+      ],
+      "watch": [],
+      "validation_errors": 0,
+      "trend_flags": [
+        "DSCR, EBITDA / (interest + current debt) (x) declined every year (1.47 -> 1.01)",
+        "Current ratio (x) declined every year (1.88 -> 1.73)",
+        "Interest coverage, EBIT / interest (x) declined every year (3.35 -> 2.03)",
+        "Gross margin declined every year (0.43 -> 0.40)",
+        "Net margin declined every year (0.05 -> 0.03)",
+        "Debt / equity (x) rose every year (1.19 -> 1.95)",
+        "Debt / EBITDA (x) rose every year (2.56 -> 3.75)"
+      ]
+    },
+    {
+      "company": "Emberline Clinics Partners (fictional)",
+      "dscr": 2.18,
+      "debt_to_ebitda": 1.83,
+      "current_ratio": 1.47,
+      "breaches": [],
+      "watch": [],
+      "validation_errors": 0,
+      "trend_flags": [
+        "Current ratio (x) declined every year (1.80 -> 1.47)"
+      ]
+    }
+  ],
+  "seconds": {
+    "generate_pdfs": 0.04,
+    "extract_map_check": 0.55,
+    "export_and_charts": 2.23
+  }
+}

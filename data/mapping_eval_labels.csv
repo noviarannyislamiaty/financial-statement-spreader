@@ -1,0 +1,137 @@
+set,label,statement,section,expected_code
+heldout_v1,Revenue from contracts with customers,IS,,IS.REV
+heldout_v1,Gross sales less returns,IS,,IS.REV
+heldout_v1,Net turnover,IS,,IS.REV
+heldout_v1,Total net sales,IS,,IS.REV
+heldout_v1,Income from sales,IS,,IS.REV
+heldout_v1,Cost of revenues,IS,,IS.COGS
+heldout_v1,Costs of goods and services sold,IS,,IS.COGS
+heldout_v1,Direct cost of sales,IS,,IS.COGS
+heldout_v1,Cost of merchandise sold,IS,,IS.COGS
+heldout_v1,Production costs,IS,,IS.COGS
+heldout_v1,Gross profit on sales,IS,,IS.GP
+heldout_v1,Total gross profit,IS,,IS.GP
+heldout_v1,Distribution and administrative costs,IS,,IS.SGA
+heldout_v1,Selling & admin expenses,IS,,IS.SGA
+heldout_v1,Admin and selling costs,IS,,IS.SGA
+heldout_v1,Other operating expenses,IS,,IS.SGA
+heldout_v1,"Sales, general & admin",IS,,IS.SGA
+heldout_v1,Depreciation expense,IS,,IS.DA
+heldout_v1,Depreciation of property and equipment,IS,,IS.DA
+heldout_v1,Amortisation and depreciation charges,IS,,IS.DA
+heldout_v1,Operating result,IS,,IS.EBIT
+heldout_v1,Earnings before interest and taxes,IS,,IS.EBIT
+heldout_v1,Total operating income,IS,,IS.EBIT
+heldout_v1,Interest on borrowings,IS,,IS.INT
+heldout_v1,Financing costs,IS,,IS.INT
+heldout_v1,Interest and finance charges,IS,,IS.INT
+heldout_v1,Interest cost,IS,,IS.INT
+heldout_v1,Profit before income tax,IS,,IS.EBT
+heldout_v1,Pretax profit,IS,,IS.EBT
+heldout_v1,Income before taxes,IS,,IS.EBT
+heldout_v1,Earnings before income taxes,IS,,IS.EBT
+heldout_v1,Income tax,IS,,IS.TAX
+heldout_v1,Tax charge,IS,,IS.TAX
+heldout_v1,Provision for taxes,IS,,IS.TAX
+heldout_v1,Corporate tax,IS,,IS.TAX
+heldout_v1,Net profit for the period,IS,,IS.NI
+heldout_v1,Net income attributable to owners,IS,,IS.NI
+heldout_v1,Profit for the period,IS,,IS.NI
+heldout_v1,Earnings for the year,IS,,IS.NI
+heldout_v1,Cash on hand and in banks,BS,current,BS.CASH
+heldout_v1,Cash & short-term deposits,BS,current,BS.CASH
+heldout_v1,Bank and cash,BS,current,BS.CASH
+heldout_v1,Trade debtors,BS,current,BS.AR
+heldout_v1,Receivables from customers,BS,current,BS.AR
+heldout_v1,"Customer receivables, net",BS,current,BS.AR
+heldout_v1,Trade accounts receivable,BS,current,BS.AR
+heldout_v1,Stock in trade,BS,current,BS.INV
+heldout_v1,Raw materials and finished goods,BS,current,BS.INV
+heldout_v1,"Inventories, net",BS,current,BS.INV
+heldout_v1,Goods held for resale,BS,current,BS.INV
+heldout_v1,Prepayments and other assets,BS,current,BS.OCA
+heldout_v1,Deposits and prepayments,BS,current,BS.OCA
+heldout_v1,Other short-term assets,BS,current,BS.OCA
+heldout_v1,Total of current assets,BS,current,BS.TCA
+heldout_v1,Aggregate current assets,BS,current,BS.TCA
+heldout_v1,"Plant and equipment, net",BS,noncurrent,BS.PPE
+heldout_v1,"Property and equipment, net of depreciation",BS,noncurrent,BS.PPE
+heldout_v1,"Land, buildings and machinery",BS,noncurrent,BS.PPE
+heldout_v1,Net PP&E,BS,noncurrent,BS.PPE
+heldout_v1,Long-term investments and other assets,BS,noncurrent,BS.ONCA
+heldout_v1,Non-current other assets,BS,noncurrent,BS.ONCA
+heldout_v1,Intangibles and other assets,BS,noncurrent,BS.ONCA
+heldout_v1,Total assets employed,BS,,BS.TA
+heldout_v1,Sum of assets,BS,,BS.TA
+heldout_v1,Trade creditors,BS,current,BS.AP
+heldout_v1,Amounts owed to suppliers,BS,current,BS.AP
+heldout_v1,Supplier payables,BS,current,BS.AP
+heldout_v1,Accounts payable and accruals,BS,current,BS.AP
+heldout_v1,Current portion of borrowings,BS,current,BS.STD
+heldout_v1,Loans due within one year,BS,current,BS.STD
+heldout_v1,"Notes payable, current",BS,current,BS.STD
+heldout_v1,Short-term loans,BS,current,BS.STD
+heldout_v1,Accrued expenses payable,BS,current,BS.ACCR
+heldout_v1,Other short-term liabilities,BS,current,BS.ACCR
+heldout_v1,Accruals and deferred income,BS,current,BS.ACCR
+heldout_v1,Total of current liabilities,BS,current,BS.TCL
+heldout_v1,Aggregate current liabilities,BS,current,BS.TCL
+heldout_v1,Borrowings due after one year,BS,noncurrent,BS.LTD
+heldout_v1,"Term loans, non-current",BS,noncurrent,BS.LTD
+heldout_v1,Long-term notes payable,BS,noncurrent,BS.LTD
+heldout_v1,Loans payable after twelve months,BS,noncurrent,BS.LTD
+heldout_v1,Deferred taxes and other liabilities,BS,noncurrent,BS.ONCL
+heldout_v1,Long-term provisions,BS,noncurrent,BS.ONCL
+heldout_v1,Non-current other liabilities,BS,noncurrent,BS.ONCL
+heldout_v1,Total of liabilities,BS,,BS.TL
+heldout_v1,Total debts and liabilities,BS,,BS.TL
+heldout_v1,Ordinary shares,BS,,BS.SC
+heldout_v1,Contributed capital,BS,,BS.SC
+heldout_v1,Members' capital,BS,,BS.SC
+heldout_v1,Owners' capital contributions,BS,,BS.SC
+heldout_v1,Accumulated surplus,BS,,BS.RE
+heldout_v1,Undistributed profits,BS,,BS.RE
+heldout_v1,Reserves and retained earnings,BS,,BS.RE
+heldout_v1,Profit and loss reserve,BS,,BS.RE
+heldout_v1,Total owners' equity,BS,,BS.TE
+heldout_v1,Equity attributable to owners,BS,,BS.TE
+heldout_v1,Total members' equity,BS,,BS.TE
+heldout_v1,Total liabilities & owners' equity,BS,,BS.TLE
+heldout_v1,Total funding,BS,,BS.TLE
+heldout_v1,"Liabilities and equity, total",BS,,BS.TLE
+blind_v2,Sales to third parties,IS,,IS.REV
+blind_v2,Fee income,IS,,IS.REV
+blind_v2,Net revenues from services,IS,,IS.REV
+blind_v2,Cost of services rendered,IS,,IS.COGS
+blind_v2,Materials and labour consumed,IS,,IS.COGS
+blind_v2,Gross result,IS,,IS.GP
+blind_v2,Staff and office costs,IS,,IS.SGA
+blind_v2,"Marketing, general and administration",IS,,IS.SGA
+blind_v2,Amortization of intangibles and depreciation,IS,,IS.DA
+blind_v2,Operating earnings,IS,,IS.EBIT
+blind_v2,Interest charges on loans,IS,,IS.INT
+blind_v2,Net finance costs,IS,,IS.INT
+blind_v2,Result before taxation,IS,,IS.EBT
+blind_v2,Income tax provision,IS,,IS.TAX
+blind_v2,Net income for the year,IS,,IS.NI
+blind_v2,Profit attributable to shareholders,IS,,IS.NI
+blind_v2,Cash in hand,BS,current,BS.CASH
+blind_v2,Short-term bank deposits and cash,BS,current,BS.CASH
+blind_v2,Amounts due from customers,BS,current,BS.AR
+blind_v2,Finished goods and work in progress,BS,current,BS.INV
+blind_v2,Prepaid rent and other assets,BS,current,BS.OCA
+blind_v2,"Total current assets, net",BS,current,BS.TCA
+blind_v2,"Buildings and equipment, net",BS,noncurrent,BS.PPE
+blind_v2,Software and other intangibles,BS,noncurrent,BS.ONCA
+blind_v2,Grand total of assets,BS,,BS.TA
+blind_v2,Due to suppliers,BS,current,BS.AP
+blind_v2,"Revolving credit facility, current",BS,current,BS.STD
+blind_v2,Wages and taxes accrued,BS,current,BS.ACCR
+blind_v2,Total short-term liabilities,BS,current,BS.TCL
+blind_v2,Senior secured term loan,BS,noncurrent,BS.LTD
+blind_v2,Lease and other long-term obligations,BS,noncurrent,BS.ONCL
+blind_v2,"Total liabilities, all",BS,,BS.TL
+blind_v2,Issued share capital,BS,equity,BS.SC
+blind_v2,Accumulated deficit,BS,equity,BS.RE
+blind_v2,Total equity of owners,BS,equity,BS.TE
+blind_v2,TOTAL LIABILITIES AND OWNERS' EQUITY,BS,,BS.TLE

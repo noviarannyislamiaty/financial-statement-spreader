@@ -1,0 +1,175 @@
+company,layout,code,label_in_pdf,label_set
+Bluefinch Tooling Co. (fictional),A,IS.REV,Net sales,known
+Bluefinch Tooling Co. (fictional),A,IS.COGS,Direct costs,known
+Bluefinch Tooling Co. (fictional),A,IS.GP,Gross margin,known
+Bluefinch Tooling Co. (fictional),A,IS.SGA,"Selling, general and administrative expenses",known
+Bluefinch Tooling Co. (fictional),A,IS.DA,Depreciation & amortisation,known
+Bluefinch Tooling Co. (fictional),A,IS.EBIT,Operating profit,known
+Bluefinch Tooling Co. (fictional),A,IS.INT,Net interest expense,known
+Bluefinch Tooling Co. (fictional),A,IS.EBT,EBT,known
+Bluefinch Tooling Co. (fictional),A,IS.TAX,Tax charge,heldout
+Bluefinch Tooling Co. (fictional),A,IS.NI,Profit for the year,known
+Bluefinch Tooling Co. (fictional),A,BS.CASH,Cash at bank,known
+Bluefinch Tooling Co. (fictional),A,BS.AR,Trade receivables,known
+Bluefinch Tooling Co. (fictional),A,BS.INV,"Inventories, net",heldout
+Bluefinch Tooling Co. (fictional),A,BS.OCA,Prepaid expenses,known
+Bluefinch Tooling Co. (fictional),A,BS.TCA,Total current assets,known
+Bluefinch Tooling Co. (fictional),A,BS.PPE,"Land, buildings and machinery",heldout
+Bluefinch Tooling Co. (fictional),A,BS.ONCA,Intangibles and other assets,heldout
+Bluefinch Tooling Co. (fictional),A,BS.TA,Assets total,known
+Bluefinch Tooling Co. (fictional),A,BS.AP,Trade payables,known
+Bluefinch Tooling Co. (fictional),A,BS.STD,Current maturities of long-term debt,known
+Bluefinch Tooling Co. (fictional),A,BS.ACCR,Accrued liabilities,known
+Bluefinch Tooling Co. (fictional),A,BS.TCL,Total current liabilities,known
+Bluefinch Tooling Co. (fictional),A,BS.LTD,Long-term notes payable,heldout
+Bluefinch Tooling Co. (fictional),A,BS.ONCL,Deferred taxes and other liabilities,heldout
+Bluefinch Tooling Co. (fictional),A,BS.TL,Total liabilities,known
+Bluefinch Tooling Co. (fictional),A,BS.SC,Common stock and additional paid-in capital,known
+Bluefinch Tooling Co. (fictional),A,BS.RE,Reserves and retained earnings,heldout
+Bluefinch Tooling Co. (fictional),A,BS.TE,Net worth,known
+Bluefinch Tooling Co. (fictional),A,BS.TLE,Total liabilities and equity,known
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.REV,Income from sales,heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.COGS,COGS,known
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.GP,Gross profit,known
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.SGA,Admin and selling costs,heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.DA,Depreciation & amortisation,known
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.EBIT,Profit from operations,known
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.INT,Interest cost,heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.EBT,Income before income taxes,known
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.TAX,Income tax,heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,IS.NI,Profit after tax,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.CASH,Cash at bank,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.AR,"Accounts receivable, net",known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.INV,Inventories,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.OCA,Other current assets,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.TCA,Total current assets,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.PPE,"Property and equipment, net of depreciation",heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.ONCA,Other noncurrent assets,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.TA,Sum of assets,heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.AP,Trade payables,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.STD,Current portion of borrowings,heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.ACCR,Accrued expenses,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.TCL,Total current liabilities,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.LTD,Long-term borrowings,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.ONCL,Deferred tax liabilities,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.TL,Total liabilities,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.SC,Share capital,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.RE,Reserves and retained earnings,heldout
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.TE,Total shareholders' equity,known
+Harrowgate Fresh Foods Ltd. (fictional),B,BS.TLE,Total liabilities and equity,known
+Quillmere Software Inc. (fictional),C,IS.REV,Operating revenue,known
+Quillmere Software Inc. (fictional),C,IS.COGS,Cost of products sold,known
+Quillmere Software Inc. (fictional),C,IS.GP,Gross profit on sales,heldout
+Quillmere Software Inc. (fictional),C,IS.SGA,General and administrative expenses,known
+Quillmere Software Inc. (fictional),C,IS.DA,Depreciation expense,heldout
+Quillmere Software Inc. (fictional),C,IS.EBIT,EBIT,known
+Quillmere Software Inc. (fictional),C,IS.INT,Interest on borrowings,heldout
+Quillmere Software Inc. (fictional),C,IS.EBT,Income before tax,known
+Quillmere Software Inc. (fictional),C,IS.TAX,Taxation,known
+Quillmere Software Inc. (fictional),C,IS.NI,Net income attributable to owners,heldout
+Quillmere Software Inc. (fictional),C,BS.CASH,Cash at bank,known
+Quillmere Software Inc. (fictional),C,BS.AR,Trade receivables,known
+Quillmere Software Inc. (fictional),C,BS.INV,Inventories,known
+Quillmere Software Inc. (fictional),C,BS.OCA,Other current assets,known
+Quillmere Software Inc. (fictional),C,BS.TCA,Current assets total,known
+Quillmere Software Inc. (fictional),C,BS.PPE,"Property and equipment, net of depreciation",heldout
+Quillmere Software Inc. (fictional),C,BS.ONCA,Intangible assets,known
+Quillmere Software Inc. (fictional),C,BS.TA,Total assets,known
+Quillmere Software Inc. (fictional),C,BS.AP,Trade payables,known
+Quillmere Software Inc. (fictional),C,BS.STD,Short-term debt,known
+Quillmere Software Inc. (fictional),C,BS.ACCR,Other current liabilities,known
+Quillmere Software Inc. (fictional),C,BS.TCL,Total of current liabilities,heldout
+Quillmere Software Inc. (fictional),C,BS.LTD,Non-current borrowings,known
+Quillmere Software Inc. (fictional),C,BS.ONCL,Other non-current liabilities,known
+Quillmere Software Inc. (fictional),C,BS.TL,Total liabilities,known
+Quillmere Software Inc. (fictional),C,BS.SC,Paid-in capital,known
+Quillmere Software Inc. (fictional),C,BS.RE,Retained earnings,known
+Quillmere Software Inc. (fictional),C,BS.TE,Total members' equity,heldout
+Quillmere Software Inc. (fictional),C,BS.TLE,Total liabilities and stockholders' equity,known
+Saltmarsh Logistics Group (fictional),A,IS.REV,Total revenue,known
+Saltmarsh Logistics Group (fictional),A,IS.COGS,Cost of sales,known
+Saltmarsh Logistics Group (fictional),A,IS.GP,Gross profit on sales,heldout
+Saltmarsh Logistics Group (fictional),A,IS.SGA,Other operating expenses,heldout
+Saltmarsh Logistics Group (fictional),A,IS.DA,Amortization and depreciation,known
+Saltmarsh Logistics Group (fictional),A,IS.EBIT,Total operating income,heldout
+Saltmarsh Logistics Group (fictional),A,IS.INT,Net interest expense,known
+Saltmarsh Logistics Group (fictional),A,IS.EBT,EBT,known
+Saltmarsh Logistics Group (fictional),A,IS.TAX,Provision for taxes,heldout
+Saltmarsh Logistics Group (fictional),A,IS.NI,Net profit,known
+Saltmarsh Logistics Group (fictional),A,BS.CASH,Bank and cash,heldout
+Saltmarsh Logistics Group (fictional),A,BS.AR,"Customer receivables, net",heldout
+Saltmarsh Logistics Group (fictional),A,BS.INV,Stock in trade,heldout
+Saltmarsh Logistics Group (fictional),A,BS.OCA,Prepaid expenses and other current assets,known
+Saltmarsh Logistics Group (fictional),A,BS.TCA,Total of current assets,heldout
+Saltmarsh Logistics Group (fictional),A,BS.PPE,PP&E,known
+Saltmarsh Logistics Group (fictional),A,BS.ONCA,Other noncurrent assets,known
+Saltmarsh Logistics Group (fictional),A,BS.TA,Total assets employed,heldout
+Saltmarsh Logistics Group (fictional),A,BS.AP,Accounts payable,known
+Saltmarsh Logistics Group (fictional),A,BS.STD,Current portion of long-term debt,known
+Saltmarsh Logistics Group (fictional),A,BS.ACCR,Accrued expenses,known
+Saltmarsh Logistics Group (fictional),A,BS.TCL,Current liabilities total,known
+Saltmarsh Logistics Group (fictional),A,BS.LTD,Long-term borrowings,known
+Saltmarsh Logistics Group (fictional),A,BS.ONCL,Deferred tax liabilities,known
+Saltmarsh Logistics Group (fictional),A,BS.TL,Total of liabilities,heldout
+Saltmarsh Logistics Group (fictional),A,BS.SC,Owners' capital contributions,heldout
+Saltmarsh Logistics Group (fictional),A,BS.RE,Profit and loss reserve,heldout
+Saltmarsh Logistics Group (fictional),A,BS.TE,Total shareholders' equity,known
+Saltmarsh Logistics Group (fictional),A,BS.TLE,Total liabilities and equity,known
+Copperleaf Home Goods LLC (fictional),B,IS.REV,Sales revenue,known
+Copperleaf Home Goods LLC (fictional),B,IS.COGS,Production costs,heldout
+Copperleaf Home Goods LLC (fictional),B,IS.GP,Gross profit,known
+Copperleaf Home Goods LLC (fictional),B,IS.SGA,Operating expenses,known
+Copperleaf Home Goods LLC (fictional),B,IS.DA,Depreciation,known
+Copperleaf Home Goods LLC (fictional),B,IS.EBIT,Income from operations,known
+Copperleaf Home Goods LLC (fictional),B,IS.INT,Net interest expense,known
+Copperleaf Home Goods LLC (fictional),B,IS.EBT,Pre-tax income,known
+Copperleaf Home Goods LLC (fictional),B,IS.TAX,Provision for income taxes,known
+Copperleaf Home Goods LLC (fictional),B,IS.NI,Earnings for the year,heldout
+Copperleaf Home Goods LLC (fictional),B,BS.CASH,Cash,known
+Copperleaf Home Goods LLC (fictional),B,BS.AR,Trade accounts receivable,heldout
+Copperleaf Home Goods LLC (fictional),B,BS.INV,Stock,known
+Copperleaf Home Goods LLC (fictional),B,BS.OCA,Prepaid expenses,known
+Copperleaf Home Goods LLC (fictional),B,BS.TCA,Total of current assets,heldout
+Copperleaf Home Goods LLC (fictional),B,BS.PPE,"Land, buildings and machinery",heldout
+Copperleaf Home Goods LLC (fictional),B,BS.ONCA,Long-term investments and other assets,heldout
+Copperleaf Home Goods LLC (fictional),B,BS.TA,Assets total,known
+Copperleaf Home Goods LLC (fictional),B,BS.AP,Payables,known
+Copperleaf Home Goods LLC (fictional),B,BS.STD,Short-term borrowings,known
+Copperleaf Home Goods LLC (fictional),B,BS.ACCR,Accruals,known
+Copperleaf Home Goods LLC (fictional),B,BS.TCL,Total of current liabilities,heldout
+Copperleaf Home Goods LLC (fictional),B,BS.LTD,Long-term borrowings,known
+Copperleaf Home Goods LLC (fictional),B,BS.ONCL,Long-term provisions,heldout
+Copperleaf Home Goods LLC (fictional),B,BS.TL,Total liabilities,known
+Copperleaf Home Goods LLC (fictional),B,BS.SC,Paid-in capital,known
+Copperleaf Home Goods LLC (fictional),B,BS.RE,Undistributed profits,heldout
+Copperleaf Home Goods LLC (fictional),B,BS.TE,Total stockholders' equity,known
+Copperleaf Home Goods LLC (fictional),B,BS.TLE,Total liabilities and stockholders' equity,known
+Emberline Clinics Partners (fictional),C,IS.REV,Net turnover,heldout
+Emberline Clinics Partners (fictional),C,IS.COGS,Production costs,heldout
+Emberline Clinics Partners (fictional),C,IS.GP,Gross margin,known
+Emberline Clinics Partners (fictional),C,IS.SGA,"Selling, general and administrative expenses",known
+Emberline Clinics Partners (fictional),C,IS.DA,Amortization and depreciation,known
+Emberline Clinics Partners (fictional),C,IS.EBIT,Earnings before interest and taxes,heldout
+Emberline Clinics Partners (fictional),C,IS.INT,Interest paid,known
+Emberline Clinics Partners (fictional),C,IS.EBT,Earnings before tax,known
+Emberline Clinics Partners (fictional),C,IS.TAX,Tax expense,known
+Emberline Clinics Partners (fictional),C,IS.NI,Net income,known
+Emberline Clinics Partners (fictional),C,BS.CASH,Cash,known
+Emberline Clinics Partners (fictional),C,BS.AR,Trade receivables,known
+Emberline Clinics Partners (fictional),C,BS.INV,Merchandise inventory,known
+Emberline Clinics Partners (fictional),C,BS.OCA,Prepaid expenses,known
+Emberline Clinics Partners (fictional),C,BS.TCA,Aggregate current assets,heldout
+Emberline Clinics Partners (fictional),C,BS.PPE,"Property, plant and equipment, net",known
+Emberline Clinics Partners (fictional),C,BS.ONCA,Other non-current assets,known
+Emberline Clinics Partners (fictional),C,BS.TA,Total assets,known
+Emberline Clinics Partners (fictional),C,BS.AP,Creditors,known
+Emberline Clinics Partners (fictional),C,BS.STD,Bank overdraft and short-term loans,known
+Emberline Clinics Partners (fictional),C,BS.ACCR,Accrued expenses,known
+Emberline Clinics Partners (fictional),C,BS.TCL,Total of current liabilities,heldout
+Emberline Clinics Partners (fictional),C,BS.LTD,Long-term debt,known
+Emberline Clinics Partners (fictional),C,BS.ONCL,Other noncurrent liabilities,known
+Emberline Clinics Partners (fictional),C,BS.TL,Total liabilities,known
+Emberline Clinics Partners (fictional),C,BS.SC,Members' capital,heldout
+Emberline Clinics Partners (fictional),C,BS.RE,Profit and loss reserve,heldout
+Emberline Clinics Partners (fictional),C,BS.TE,Total members' equity,heldout
+Emberline Clinics Partners (fictional),C,BS.TLE,Total liabilities and shareholders' equity,known
